@@ -1,6 +1,5 @@
 
 import Section from "./Section";
-import TaskBoard from "./TaskBoard";
 
 const repo = "https://github.com/shankruganganahalli003-cpu/";
 
@@ -30,7 +29,13 @@ const projects = [
     description:
       "A college internal assessment management application designed to organize student assessments, academic records and management workflows.",
     link: "IA-management",
-    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
     points: [
       "Student, teacher and admin role management",
       "Internal assessment record management",
@@ -56,9 +61,11 @@ export default function Projects() {
             <p className="text-xs font-bold uppercase tracking-[0.25em] text-cyan-400">
               My development journey
             </p>
+
             <h3 className="mt-2 text-2xl font-black text-white sm:text-3xl">
               Projects & Experiments
             </h3>
+
             <p className="mt-3 max-w-xl text-sm leading-7 text-slate-400">
               A collection of applications I've developed to strengthen my
               full-stack development skills and solve practical problems.
@@ -77,7 +84,7 @@ export default function Projects() {
 
         {/* Project Cards */}
         <div className="relative grid gap-6 lg:grid-cols-2">
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <article
               key={project.title}
               className="group relative flex flex-col overflow-hidden rounded-3xl border border-blue-400/15 bg-gradient-to-br from-blue-500/[0.07] via-slate-950 to-cyan-500/[0.04] p-6 shadow-xl shadow-black/10 backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 hover:border-cyan-400/40 hover:shadow-blue-950/30 sm:p-8"
@@ -85,11 +92,12 @@ export default function Projects() {
               {/* Card glow */}
               <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-blue-500/10 blur-[80px] transition group-hover:bg-cyan-500/15" />
 
-              <div className="relative flex flex-col">
+              <div className="relative flex flex-1 flex-col">
 
                 {/* Top section */}
                 <div className="flex items-center justify-between">
                   <span className="text-4xl">{project.icon}</span>
+
                   <span className="text-4xl font-black text-blue-400/20">
                     {project.number}
                   </span>
@@ -147,30 +155,24 @@ export default function Projects() {
                   </div>
                 </div>
 
-                {/* Existing TaskBoard */}
-                {project.link === "IA-management" && (
-                  <div className="mt-7 overflow-hidden rounded-2xl border border-blue-400/15 bg-black/30 p-3">
-                    <p className="mb-3 text-xs font-bold uppercase tracking-widest text-cyan-400">
-                      Interactive Preview
-                    </p>
-                    <TaskBoard />
-                  </div>
-                )}
-
                 {/* GitHub button */}
-                <div className="mt-8 border-t border-white/[0.07] pt-6">
-                  <a
-                    href={repo + project.link}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="group/btn inline-flex w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-500/15 transition duration-300 hover:-translate-y-1 hover:shadow-cyan-500/20"
-                  >
-                    <span>View Source Code</span>
-                    <span className="transition-transform group-hover/btn:translate-x-1">
-                      ↗
-                    </span>
-                  </a>
+                <div className="mt-auto pt-8">
+                  <div className="border-t border-white/[0.07] pt-6">
+                    <a
+                      href={repo + project.link}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="group/btn inline-flex w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-500/15 transition duration-300 hover:-translate-y-1 hover:shadow-cyan-500/20"
+                    >
+                      <span>View Source Code</span>
+
+                      <span className="transition-transform group-hover/btn:translate-x-1">
+                        ↗
+                      </span>
+                    </a>
+                  </div>
                 </div>
+
               </div>
             </article>
           ))}
@@ -182,6 +184,7 @@ export default function Projects() {
             <h3 className="font-bold text-white">
               More projects coming soon!
             </h3>
+
             <p className="mt-1 text-sm text-slate-400">
               Continuously learning, building and improving my skills.
             </p>
@@ -194,6 +197,7 @@ export default function Projects() {
             Let's Connect →
           </a>
         </div>
+
       </div>
     </Section>
   );
