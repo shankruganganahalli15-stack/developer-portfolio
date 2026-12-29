@@ -52,17 +52,7 @@ export default function Hero() {
       <div className="relative mx-auto w-full max-w-7xl">
         <div className="mx-auto w-full max-w-4xl text-center">
 
-          {/* Availability */}
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/[0.08] px-3.5 py-2 shadow-lg shadow-blue-500/5 backdrop-blur-xl sm:mb-4">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-400 opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-400" />
-            </span>
-            <span className="text-[11px] font-semibold tracking-wide text-blue-200 sm:text-xs">
-              Available for Remote Internships
-            </span>
-          </div>
-
+      
           <p className="mb-1 text-[11px] font-bold uppercase tracking-[0.3em] text-blue-400 sm:text-xs">
             Hello, I'm
           </p>
