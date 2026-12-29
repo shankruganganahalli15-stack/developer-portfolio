@@ -63,10 +63,11 @@ export default function Hero() {
             <span className="mt-1 block bg-gradient-to-r from-blue-400 via-cyan-300 to-blue-500 bg-clip-text text-transparent">
               Ganganahalli.
             </span>
+            
           </h1>
 
           {/* Role */}
-          <div className="mt-3 flex flex-wrap items-center justify-center gap-3">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
             <span className="rounded-lg border border-blue-400/20 bg-blue-500/10 px-3 py-1.5 text-xs font-bold text-blue-300 sm:text-sm">
               React Developer
             </span>
