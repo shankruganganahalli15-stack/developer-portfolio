@@ -16,13 +16,13 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative isolate flex min-h-[calc(100svh-72px)] w-full items-center overflow-hidden bg-[#030712] px-4 py-8 sm:px-8 lg:h-[calc(100svh-72px)] lg:min-h-0 lg:py-5"
+      className="relative isolate flex min-h-[calc(100svh-72px)] w-full items-start overflow-hidden bg-[#030712] px-4 pt-5 pb-6 sm:px-8 sm:pt-6 lg:h-[calc(100svh-72px)] lg:min-h-0 lg:pt-4 lg:pb-3"
     >
       {/* Background effects */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute -left-40 top-10 h-96 w-96 rounded-full bg-blue-600/20 blur-[130px]" />
         <div className="absolute -right-40 bottom-0 h-[30rem] w-[30rem] rounded-full bg-cyan-500/15 blur-[140px]" />
-        <div className="absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-600/10 blur-[120px]" />
+        <div className="absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 bg-indigo-600/10 blur-[120px]" />
 
         <div
           className="absolute inset-0 opacity-[0.06]"
@@ -50,10 +50,10 @@ export default function Hero() {
 
       {/* Main content */}
       <div className="relative mx-auto w-full max-w-7xl">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto w-full max-w-4xl text-center">
 
           {/* Availability */}
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/[0.08] px-3.5 py-2 shadow-lg shadow-blue-500/5 backdrop-blur-xl sm:mb-5">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/[0.08] px-3.5 py-2 shadow-lg shadow-blue-500/5 backdrop-blur-xl sm:mb-4">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-400" />
@@ -63,7 +63,7 @@ export default function Hero() {
             </span>
           </div>
 
-          <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.3em] text-blue-400 sm:text-xs">
+          <p className="mb-1 text-[11px] font-bold uppercase tracking-[0.3em] text-blue-400 sm:text-xs">
             Hello, I'm
           </p>
 
@@ -76,7 +76,7 @@ export default function Hero() {
           </h1>
 
           {/* Role */}
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-3">
             <span className="rounded-lg border border-blue-400/20 bg-blue-500/10 px-3 py-1.5 text-xs font-bold text-blue-300 sm:text-sm">
               React Developer
             </span>
@@ -87,15 +87,15 @@ export default function Hero() {
           </div>
 
           {/* Introduction */}
-          <p className="mx-auto mt-4 max-w-2xl text-xs leading-6 text-slate-400 sm:text-sm sm:leading-7">
+          <p className="mx-auto mt-3 max-w-2xl text-xs leading-6 text-slate-400 sm:text-sm sm:leading-7">
             I build modern, responsive and user-friendly web applications.
             Passionate about React development, creating elegant interfaces
             and turning ideas into real-world digital solutions.
           </p>
 
           {/* Skills */}
-          <div className="mt-5">
-            <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 sm:text-xs">
+          <div className="mt-4">
+            <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 sm:text-xs">
               Technologies I work with
             </p>
 
@@ -113,7 +113,7 @@ export default function Hero() {
           </div>
 
           {/* Buttons */}
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
+          <div className="mt-5 flex flex-wrap justify-center gap-3">
             <a
               href="#projects"
               className="group inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 px-5 py-3 text-xs font-bold text-white shadow-xl shadow-blue-600/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-cyan-500/30 active:scale-95 sm:text-sm"
@@ -133,7 +133,7 @@ export default function Hero() {
           </div>
 
           {/* Social links */}
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-white/[0.07] pt-4">
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-white/[0.07] pt-3">
             <span className="text-[10px] font-medium tracking-wide text-slate-500">
               CONNECT WITH ME
             </span>
